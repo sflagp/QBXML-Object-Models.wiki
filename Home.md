@@ -4,6 +4,7 @@ The QbModels has the following paradigm. For the most part, there should be one 
 
 If you hover the mouse over a property, you should now see intellisense on the property.
 For example, if you hover over the property MatchCriterion, intellisense should show the following:
+
 ![image](https://user-images.githubusercontent.com/56395390/162215031-e6614010-6c58-487f-b6a4-02d9737a6509.png)
 
 After creating a request, you can pass generate the QBXML by using ToString(). The RP will return a QBXML string that can then be passed into the appropriate Qb__View object. There should be a Qb__View object for each request defined by the SDK. One view can handle the Query/Add/Mod requests for the request type. Regardless if the request type is CustomerQueryRq or CustomerAddRq or CustomerModRq, the result of all three can be instantiated with the same view object.  In this case, QbCustomersView (note that Customer is plural, most will be like that).
